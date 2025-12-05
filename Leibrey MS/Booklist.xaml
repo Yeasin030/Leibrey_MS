@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.Booklist"
+             Title="Booklist" Shell.BackgroundColor="White"
+             Shell.TitleColor="#FF8243" BackgroundImageSource="baground.jpeg" >
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" 
+                         Padding="20">
+            <Grid>
+
+
+                <SearchBar HorizontalOptions="Center" Placeholder="Search Book" WidthRequest="200" 
+                   PlaceholderColor="Black" TextColor="Black"
+                   BackgroundColor="LightGray" ReturnType="Go" />
+                <StackLayout>
+                    <Button HorizontalOptions="Start" WidthRequest="30" ImageSource="plus.png" Clicked="Onbookaddpage" >
+
+                    </Button>
+                </StackLayout>
+            </Grid>
+
+            <Grid HorizontalOptions="Center">
+                <StackLayout Orientation="Horizontal">
+                    <Button ImageSource="atomic.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+
+                    </Button>
+
+
+                    <StackLayout Orientation="Horizontal" Padding="10">
+                    </StackLayout>
+
+                    <Button ImageSource="humantiy.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+                    </Button>
+                </StackLayout>
+            </Grid>
+            <Grid HorizontalOptions="Center">
+                <StackLayout Orientation="Horizontal">
+                    <Button ImageSource="liane.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+
+                    </Button>
+
+
+                    <StackLayout Orientation="Horizontal" Padding="10">
+                    </StackLayout>
+
+                    <Button ImageSource="thewomen.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+                    </Button>
+                </StackLayout>
+            </Grid>
+            <Grid HorizontalOptions="Center">
+                <StackLayout Orientation="Horizontal">
+                    <Button ImageSource="philip.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+
+                    </Button>
+
+
+                    <StackLayout Orientation="Horizontal" Padding="10">
+                    </StackLayout>
+
+                    <Button ImageSource="atomic.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+                    </Button>
+                </StackLayout>
+            </Grid>
+            <Grid HorizontalOptions="Center">
+                <StackLayout Orientation="Horizontal">
+                    <Button ImageSource="humantiy.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+
+                    </Button>
+
+
+                    <StackLayout Orientation="Horizontal" Padding="10">
+                    </StackLayout>
+
+                    <Button ImageSource="liane.jpg" WidthRequest="150" Clicked="Onbook" BackgroundColor="#0dadd1">
+
+                    </Button>
+                </StackLayout>
+            </Grid>
+
+
+
+
+
+            <Button  Text="Back" Clicked="Onback" 
+                    Margin="0,30,0,0" WidthRequest="200" HeightRequest="20"
+                 BackgroundColor="#FF8243">
+                <Button.Shadow>
+                    <Shadow Brush="#FF8243"
+                        Offset="15,15"
+                        Radius="20"
+                        Opacity="0.5" />
+
+                </Button.Shadow>
+
+
+            </Button>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

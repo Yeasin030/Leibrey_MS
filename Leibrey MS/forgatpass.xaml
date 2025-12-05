@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.forgatpass"
+             Title="ForgatPassword" Shell.BackgroundColor="White" 
+                    Shell.TitleColor="#FF8243">
+    
+    
+    <VerticalStackLayout BackgroundColor="White" Spacing="15">
+        <Image Source="login1.png" Aspect="AspectFit" HeightRequest="185"/>
+        <Label TextType="Text" Text="Forgat Passwoordd" FontSize="20" FontAttributes="Bold"
+             TextColor="Black" HorizontalOptions="Center" />
+
+        <Entry Placeholder="Email" TextColor="Black" PlaceholderColor="Black" 
+             BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry Placeholder="New Password" TextColor="Black" PlaceholderColor="Black" 
+             BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next" IsPassword="True"/>
+        <Entry Placeholder="Confarm Password" TextColor="Black" PlaceholderColor="Black" 
+             BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Done" IsPassword="True"/>
+        <Button Text="Forgat Password" TextColor="White" FontSize=" 20" HorizontalOptions="Fill" Margin="50,0,50,0"
+       Clicked="OnForgatpass" BackgroundColor="#FF8243">
+            <Button.Shadow>
+                <Shadow Brush="#FF8243"
+                      Offset="15,15"
+                      Radius="20"
+                      Opacity="0.5"/>
+
+            </Button.Shadow>
+
+        </Button>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.Views.Registration"
+             Title="Registration">
+    
+    <VerticalStackLayout Spacing="12">
+        <Label TextType="Text" Text="Creat Account" FontSize="40" FontAttributes="Bold" TextColor="Black" HorizontalOptions="Center" />
+        <Label TextType="Text" Text="Enter your Ditels and creat a new account." TextColor="Black" HorizontalOptions="Center" />
+        <Entry x:Name="Emailenrty" Placeholder="Email" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry x:Name="Fullnameentry" Placeholder="FullName" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry x:Name="Usernameentry" Placeholder="Username" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry x:Name="Passwordentry" Placeholder="Password" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next" IsPassword="True"/>
+        <Entry x:Name="passwordentry" Placeholder="Confarm Password" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next" IsPassword="True"/>
+        <Button  Text="Sign_In" FontSize="20" BackgroundColor="#FF8243"
+        HorizontalOptions="Fill" Margin="50,0,50,0" Clicked="OnRegBtnClike">
+            <Button.Shadow>
+                <Shadow Brush="#FF8243"
+    Offset="15,15"
+    Radius="20"
+    Opacity="0.5"/>
+
+            </Button.Shadow>
+        </Button>
+    </VerticalStackLayout>
+</ContentPage>

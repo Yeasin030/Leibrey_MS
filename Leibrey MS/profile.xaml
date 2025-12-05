@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.profile"
+             Title="profile" Shell.BackgroundColor="White"
+           Shell.TitleColor="#FF8243" BackgroundImageSource="baground.jpeg" >
+    <ScrollView>
+
+
+        <VerticalStackLayout Spacing="20"
+                         Padding="25">
+            <Grid>
+
+                <Label Text="Account" FontAttributes="Bold"  TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+                   WidthRequest="150" HeightRequest="60"/>
+                <StackLayout>
+
+                    <Image Source="setting.png" WidthRequest="30" HeightRequest="30"
+                       HorizontalOptions="Center" VerticalOptions="Center"  />
+                </StackLayout>
+            </Grid>
+            <Border WidthRequest="400" >
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+                    Opacity="2.8" 
+                    Radius="10" 
+                    Offset="5,5" />
+                </Border.Shadow>
+
+                <Grid>
+
+                    <Label Text="Profile Pictur" FontAttributes="Bold"  TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+                   WidthRequest="350" />
+                    <StackLayout>
+                        <Image Source="ccccc.jpg" WidthRequest="30" HeightRequest="30"
+                        HorizontalOptions="Center" VerticalOptions="Center"  />
+
+                    </StackLayout>
+
+
+                </Grid>
+            </Border>
+
+            <Border WidthRequest="400">
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+                    Opacity="2.8" 
+                    Radius="10" 
+                    Offset="5,5" />
+                </Border.Shadow>
+
+                <Grid>
+
+                    <Label Text="Name " FontAttributes="Bold"  TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+                   WidthRequest="350" />
+                    <Image Source="iconprofile.png" WidthRequest="20" HeightRequest="30"
+                        HorizontalOptions="Start" VerticalOptions="Center"  />
+
+                    <StackLayout>
+                        <Label Text="Yeasin Arafat" TextColor="Black" VerticalOptions="Center" 
+                           HorizontalOptions="Center"/>
+
+
+                    </StackLayout>
+
+                </Grid>
+
+
+
+            </Border>
+            <Border WidthRequest="400">
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+                    Opacity="2.8" 
+                    Radius="10" 
+                    Offset="5,5" />
+                </Border.Shadow>
+
+
+                <Grid>
+
+                    <Label Text="Email " FontAttributes="Bold" TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+           WidthRequest="350" />
+                    <Image Source="email.png" WidthRequest="20" HeightRequest="30"
+                HorizontalOptions="Start" VerticalOptions="Center"  />
+
+                    <StackLayout>
+                        <Label Text="yeasinarafat5331@gmail.com" TextColor="Black" VerticalOptions="Center" 
+                   HorizontalOptions="Center"/>
+
+
+                    </StackLayout>
+
+                </Grid>
+
+            </Border>
+            <Border WidthRequest="400">
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+        Opacity="2.8" 
+        Radius="10" 
+        Offset="5,5" />
+                </Border.Shadow>
+
+
+                <Grid>
+
+                    <Label Text="Date of birth" FontAttributes="Bold" TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+           WidthRequest="350" />
+                    <Image Source="date.png" WidthRequest="20" HeightRequest="30"
+                HorizontalOptions="Start" VerticalOptions="Center"  />
+
+                    <StackLayout>
+                        <Label Text="22 sep 2004" TextColor="Black" VerticalOptions="Center" 
+                   HorizontalOptions="Center"/>
+
+
+                    </StackLayout>
+
+                </Grid>
+
+
+
+            </Border>
+            <Border WidthRequest="400">
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+        Opacity="2.8" 
+        Radius="10" 
+        Offset="5,5" />
+                </Border.Shadow>
+
+
+                <Grid>
+
+                    <Label Text="Gander" FontAttributes="Bold" TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+           WidthRequest="350" />
+                    <Image Source="iconprofile.png" WidthRequest="20" HeightRequest="30"
+                HorizontalOptions="Start" VerticalOptions="Center"  />
+
+                    <StackLayout>
+                        <Label Text="Male" TextColor="Black" VerticalOptions="Center" 
+                   HorizontalOptions="Center"/>
+
+
+                    </StackLayout>
+
+                </Grid>
+
+
+
+            </Border>
+
+
+            <Grid>
+
+                <Label Text="Account Info" FontAttributes="Bold"  TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+           WidthRequest="220" HeightRequest="60"/>
+                <StackLayout>
+
+                    <Image Source="setting.png" WidthRequest="30" HeightRequest="30"
+               HorizontalOptions="Center" VerticalOptions="Center"  />
+                </StackLayout>
+            </Grid>
+
+
+            <Border WidthRequest="400">
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+                Opacity="2.8" 
+                Radius="10" 
+                Offset="5,5" />
+                </Border.Shadow>
+
+
+                <Grid>
+
+                    <Label Text="Username" FontAttributes="Bold" TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+           WidthRequest="350" />
+                    <Image Source="iconprofile.png" WidthRequest="20" HeightRequest="30"
+                HorizontalOptions="Start" VerticalOptions="Center"  />
+
+                    <StackLayout>
+                        <Label Text="yeasin47" TextColor="Black" VerticalOptions="Center" 
+                   HorizontalOptions="Center"/>
+
+
+                    </StackLayout>
+
+                </Grid>
+
+
+
+            </Border>
+
+            <Border WidthRequest="400">
+                <Border.Shadow>
+                    <Shadow Brush="#FF8243" 
+                Opacity="2.8" 
+                Radius="10" 
+                Offset="5,5" />
+                </Border.Shadow>
+
+                <Grid>
+
+                    <Label Text="Passwoooord" FontAttributes="Bold" TextColor="Black" VerticalOptions="Center" HorizontalOptions="Center"
+           WidthRequest="350" />
+                    <Image Source="iconprofile.png" WidthRequest="20" HeightRequest="30"
+                HorizontalOptions="Start" VerticalOptions="Center"  />
+
+                    <StackLayout>
+
+                        <Entry Placeholder="Passwrd" IsPassword="True" HorizontalOptions="Center" VerticalOptions="Center" />
+
+
+                    </StackLayout>
+
+                </Grid>
+
+
+
+            </Border>
+
+
+
+
+
+
+            <Button  Text="Back" Clicked="Onback" 
+                    Margin="0,30,0,0" WidthRequest="200" HeightRequest="20"
+                 BackgroundColor="#0DD1AE">
+                <Button.Shadow>
+                    <Shadow Brush="#0DD1AE"
+                        Offset="15,15"
+                        Radius="20"
+                        Opacity="0.5" />
+
+                </Button.Shadow>
+
+
+            </Button>
+
+            <Button  Text="Loge Out" Clicked="Onlogeout" 
+                    Margin="0,30,0,0" WidthRequest="200" HeightRequest="20"
+                 BackgroundColor="#0DD1AE">
+                <Button.Shadow>
+                    <Shadow Brush="#0DD1AE"
+                        Offset="15,15"
+                        Radius="20"
+                        Opacity="0.5" />
+
+                </Button.Shadow>
+
+
+            </Button>
+
+
+
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

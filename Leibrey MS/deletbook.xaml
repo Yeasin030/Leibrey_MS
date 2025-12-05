@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.deletbook"
+             Title="deletbook" BackgroundImageSource="baground.jpeg">
+    <VerticalStackLayout Spacing="20" Padding="15">
+        <Label Text="Add New book in this page" FontAttributes="Bold" TextColor="Black" HorizontalOptions="Center" />
+        <Entry Placeholder="Book Name" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry Placeholder="Writer Namer" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry Placeholder="Cetagury" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+        <Entry Placeholder="Book ID" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+
+        <Entry Placeholder="your name" TextColor="Black" PlaceholderColor="Black" 
+            BackgroundColor="LightGray" HorizontalOptions="Fill" Margin="50,0,50,0" ReturnType="Next"/>
+
+        <Button Text="Delete book" FontSize="20" BackgroundColor="#FF8243"
+        HorizontalOptions="Fill" Margin="50,0,50,0" Clicked="Ondeletepage">
+            <Button.Shadow>
+                <Shadow Brush="#FF8243"
+                    Offset="15,15"
+                    Radius="20"
+                    Opacity="0.5"/>
+
+            </Button.Shadow>
+        </Button>
+    </VerticalStackLayout>
+</ContentPage>

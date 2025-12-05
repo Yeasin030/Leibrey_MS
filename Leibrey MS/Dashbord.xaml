@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.Dashbord"
+             Title="Dashbord" BackgroundImageSource="baground.jpeg">
+        <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="15" >
+
+            <Label />
+
+            <Button Text="Book" Clicked="Onmorebook" ImageSource="book.png" 
+                 Margin="0,0,0,0" WidthRequest="300" HeightRequest="100" BackgroundColor="#0dadd1">
+                <Button.Shadow>
+                    <Shadow Brush="#0dadd1"
+                     Offset="15,15"
+                     Radius="20"
+                     Opacity="0.5" />
+
+                </Button.Shadow>
+                
+            </Button>
+            <Button Text="Member" Clicked="Onmoremembers" ImageSource="group.png"
+                 Margin="0,0,0,0" WidthRequest="300" HeightRequest="100" BackgroundColor="#0DD1AE">
+                <Button.Shadow>
+                    <Shadow Brush="#0DD1AE"
+                     Offset="15,15"
+                     Radius="20"
+                     Opacity="0.5" />
+
+                </Button.Shadow>
+
+            </Button>
+            <Button Text="megazin" Clicked="Onmoremagazin"  
+                 ImageSource="magazine.png" Margin="0,0,0,0" WidthRequest="300" HeightRequest="100" 
+                 BackgroundColor="#FF8243">
+                <Button.Shadow>
+                    <Shadow Brush="#FF8243"
+                     Offset="15,15"
+                     Radius="20"
+                     Opacity="0.5" />
+
+                </Button.Shadow>
+
+            </Button>
+            <Button Text="Note" Clicked="Onmorenewspaper"  
+                 ImageSource="note.png" Margin="0,0,0,0" WidthRequest="300" HeightRequest="100" 
+                 BackgroundColor="#0dadd1">
+                <Button.Shadow>
+                    <Shadow Brush="#0dadd1"
+                     Offset="15,15"
+                     Radius="20"
+                     Opacity="0.5" />
+
+                </Button.Shadow>
+
+            </Button>
+
+            <Button  Text="Account" Clicked="Onaccount" ImageSource="boy.png"
+                 Margin="0,0,0,0" WidthRequest="300" HeightRequest="100" BackgroundColor="#0DD1AE">
+                <Button.Shadow>
+                    <Shadow Brush="#0DD1AE"
+                     Offset="15,15"
+                     Radius="20"
+                     Opacity="0.5" />
+
+                </Button.Shadow>
+
+
+            </Button>
+            <Label
+             Text="Powerd By AuriX"
+                 TextColor="Black"
+                 HorizontalOptions="Center"
+                     VerticalOptions="Center"
+  
+                      FontAttributes="Bold"
+                     TextDecorations="Underline">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer
+                 Tapped="Onabout"
+                 NumberOfTapsRequired="1" />
+                </Label.GestureRecognizers>
+            </Label>
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.about"
+             Title="about" BackgroundColor="White">
+    
+    <VerticalStackLayout Spacing="15" Padding="10">
+        <Label Text="This softwaer devolop by team AuriX."
+               TextColor="Black" FontAttributes="Bold" VerticalOptions="Center" HorizontalOptions="Center"/>
+
+        <Label>
+            <Label.FormattedText>
+                <FormattedString>
+                    <Span Text="AuriX is a leading provider of software and AI development, creating innovative software solutions, websites, and desktop applications. Our expertise includes error management services and tailored AI solutions, such as chatbot development, Ai agent and automation services. With a strong focus on continuous improvement and exceptional customer service, we strive to meet and exceed our clients' expectations in a rapidly evolving digital landscape."  TextColor="Black"/>
+                </FormattedString>
+            </Label.FormattedText>
+        </Label>
+
+    </VerticalStackLayout>
+</ContentPage>

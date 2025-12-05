@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Leibrey_MS.bookupdat"
+             Title="bookupdat">
+    <ScrollView>
+
+
+        <VerticalStackLayout Spacing="5" Padding="15" BackgroundColor="White">
+            <Grid>
+
+                <StackLayout Orientation="Horizontal">
+                    <Button ImageSource="edit.png" WidthRequest="50" HeightRequest="10" 
+                             Clicked="Onedit" >
+
+                    </Button>
+                    <StackLayout Orientation="Horizontal" Padding="10">
+                    </StackLayout>
+
+                    <Button ImageSource="delete.png" WidthRequest="50"
+                        HeightRequest="10" Clicked="Ondelet" >
+
+                    </Button>
+                </StackLayout>
+            </Grid>
+
+
+            <Image Source="atomic.jpg" Aspect="Fill" HeightRequest="200" WidthRequest="200"/>
+            <Grid>
+                <Label Text="Atomic habits" TextColor="#FF8243" FontAttributes="Bold"
+                       HorizontalOptions="Center" VerticalOptions="Center"/>
+            </Grid>
+            <Grid>
+                <Label Text="James Clear" TextColor="Black" FontAttributes="Bold"
+                       HorizontalOptions="Center" VerticalOptions="Center"/>
+
+            </Grid>
+            <Grid>
+                <Label Text="Atomic habits" TextColor="#0dadd1" FontAttributes="Bold"
+                       HorizontalOptions="Center" VerticalOptions="Center"/>
+            </Grid>
+            <Grid>
+                <Label Text="#Sicology" TextColor="Black" FontAttributes="Bold"
+                       HorizontalOptions="Center" VerticalOptions="Center"/>
+
+            </Grid>
+            <Label Text="Summary --" TextColor="Black" FontAttributes="Bold" />
+            <Label>
+                <Label.FormattedText>
+                    <FormattedString>
+                        <Span Text="Atomic Habits explains how small, consistent actions—called atomic habits—can lead to remarkable long-term results. James Clear argues that success is not about huge changes, but about improving just 1% every day. These tiny improvements compound over time and become powerful.
+
+                            The book introduces the Four Laws of Behavior Change for building good habits and breaking bad ones:
+
+                            Make it obvious – Design your environment so good habits are easy to start and bad habits are hard to trigger.
+
+                            Make it attractive – Link habits with things you enjoy to increase motivation.
+
+                            Make it easy – Reduce friction; start with small, simple actions.
+
+                            Make it satisfying – Reward yourself so the habit feels good and sticks.
+
+                            Clear emphasizes focusing on systems, not goals. Goals set the direction, but systems create progress. By changing your identity—who you believe you are—you naturally adopt habits that match that identity.
+
+                            Overall, the book teaches how everyday actions, when repeated, shape your identity and determine the results you get in life." TextColor="Black" />
+                    </FormattedString>
+                </Label.FormattedText>
+            </Label>
+
+
+            <Button Text="Back" Clicked="Onback" 
+                    Margin="0,30,0,0" WidthRequest="200" HeightRequest="20"
+                BackgroundColor="#FF8243">
+                <Button.Shadow>
+                    <Shadow Brush="#FF8243"
+                Offset="15,15"
+                Radius="20"
+                Opacity="0.5" />
+
+                </Button.Shadow>
+            </Button>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
